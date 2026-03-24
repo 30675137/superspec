@@ -1,0 +1,7 @@
+{
+  "name": "superspec",
+  "display_name": "SuperSpec",
+  "tagline": "规格驱动的多 Agent 协同工作流",
+  "category": "workflow",
+  "tags": ["spec-driven", "multi-agent", "workflow", "digital-human-team"]
+}

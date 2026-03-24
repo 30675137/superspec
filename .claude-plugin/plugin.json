@@ -1,0 +1,10 @@
+{
+  "name": "superspec",
+  "version": "1.0.0",
+  "description": "规格驱动的多 Agent 协同工作流框架 — 融合 Superpowers 技能引擎与 Spec Kit 规格模板",
+  "author": "OpenClaw Digital Human Team",
+  "license": "MIT",
+  "skills": "skills/",
+  "commands": "commands/",
+  "hooks": "hooks/hooks.json"
+}

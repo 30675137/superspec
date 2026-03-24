@@ -1,0 +1,10 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "echo 'SuperSpec v1.0 已加载。使用 /orchestrate 查看项目状态，或 /discover 开始新项目。'"
+      }
+    ]
+  }
+}
